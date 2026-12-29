@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jose Salazar — Artist</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #ffffff;
+      color: #111111;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    /* DISTRIBUCIÓN GENERAL */
+
+    .container {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      min-height: 100vh;
+    }
+
+    /* COLUMNA IZQUIERDA */
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 240px;
+      height: 100vh;
+      padding: 30px 25px;
+      overflow-y: auto;
+    }
+
+    .name {
+      font-size: 13px;
+      font-weight: normal;
+      margin-bottom: 3px;
+    }
+
+    .description {
+      color: #777777;
+      margin-bottom: 35px;
+    }
+
+    .section-title {
+      color: #999999;
+      font-size: 10px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .project-list {
+      list-style: none;
+      margin-bottom: 30px;
+    }
+
+    .project-list li {
+      margin-bottom: 5px;
+    }
+
+    .project-list a {
+      color: #111111;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .project-list a:hover {
+      color: #999999;
+    }
+
+    .info-links {
+      list-style: none;
+    }
+
+    .info-links li {
+      margin-bottom: 5px;
+    }
+
+    .info-links a {
+      color: #111111;
+      text-decoration: none;
+    }
+
+    .info-links a:hover {
+      color: #999999;
+    }
+
+    /* COLUMNA DERECHA */
+
+    .gallery {
+      grid-column: 2;
+      padding: 30px 40px 50px 20px;
+    }
+
+    .project {
+      margin-bottom: 45px;
+      scroll-margin-top: 30px;
+    }
+
+    .project img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .project-caption {
+      margin-top: 7px;
+      color: #777777;
+      font-size: 10px;
+    }
+
+    /* RESPONSIVE PARA CELULARES */
+
+    @media (max-width: 700px) {
+
+      .container {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 22px 20px;
+      }
+
+      .description {
+        margin-bottom: 22px;
+      }
+
+      .gallery {
+        padding: 10px 20px 40px;
+      }
+
+      .project {
+        margin-bottom: 30px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- COLUMNA IZQUIERDA -->
+
+    <aside class="sidebar">
+
+      <h1 class="name">Jose Salazar</h1>
+
+      <p class="description">
+        Artist & Curator
+      </p>
+
+      <p class="section-title">Works</p>
+
+      <ul class="project-list">
+
+        <li><a href="#vestigios">
+          Los últimos vestigios de significado, 2026
+        </a></li>
+
+        <li><a href="#autorretrato">
+          Autorretrato con Kanye y Julia, 2024
+        </a></li>
+
+        <li><a href="#maternidad">
+          Manual de crianza y cuidados, 2026
+        </a></li>
+
+        <li><a href="#subjected">
+          Always Subjected, 2024
+        </a></li>
+
+        <li><a href="#tres-razas">
+          Las tres razas, 2026
+        </a></li>
+
+      </ul>
+
+      <p class="section-title">Information</p>
+
+      <ul class="info-links">
+
+        <li><a href="about.html">About</a></li>
+
+        <li><a href="mailto:tuemail@gmail.com">
+          Contact
+        </a></li>
+
+        <li><a href="https://www.instagram.com/tuusuario/" target="_blank">
+          Instagram
+        </a></li>
+
+      </ul>
+
+    </aside>
+
+
+    <!-- COLUMNA DERECHA: IMÁGENES -->
+
+    <main class="gallery">
+
+      <section class="project" id="vestigios">
+
+        <img src="images/vestigios.jpg"
+             alt="Los últimos vestigios de significado">
+
+        <p class="project-caption">
+          Los últimos vestigios de significado, 2026
+        </p>
+
+      </section>
+
+
+      <section class="project" id="autorretrato">
+
+        <img src="images/autorretrato.jpg"
+             alt="Autorretrato con Kanye y Julia">
+
+        <p class="project-caption">
+          Autorretrato con Kanye y Julia, 2024
+        </p>
+
+      </section>
+
+
+      <section class="project" id="maternidad">
+
+        <img src="images/maternidad.jpg"
+             alt="Manual de crianza y cuidados">
+
+        <p class="project-caption">
+          Manual de crianza y cuidados, 2026
+        </p>
+
+      </section>
+
+
+      <section class="project" id="subjected">
+
+        <img src="images/subjected.jpg"
+             alt="Always Subjected">
+
+        <p class="project-caption">
+          Always Subjected, 2024
+        </p>
+
+      </section>
+
+
+      <section class="project" id="tres-razas">
+
+        <img src="images/tres-razas.jpg"
+             alt="Las tres razas">
+
+        <p class="project-caption">
+          Las tres razas, 2026
+        </p>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
